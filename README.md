@@ -19,7 +19,7 @@ Pick a game, set your display, instruments, and DLC, and play.
 ---
 
 > [!IMPORTANT]
-> **No game files are included.** Rock Band Arena is the launcher plus the recompiled game programs. You need your own Xbox 360 copies of the games, and your own DLC if you want it. Point each game at your own extracted disc.
+> **No game files or DLC are included.** Rock Band Arena is the front-end launcher only—users must provide their own Xbox 360 game files and their own DLC. Point each game at your own extracted disc.
 
 > [!NOTE]
 > **Status as of December 25, 2026.** Four games are playable. Rock Band 3 is in progress. LEGO Rock Band is planned.
@@ -28,16 +28,14 @@ Pick a game, set your display, instruments, and DLC, and play.
 
 ## 🎮 The games
 
-| Tour stop | Game | Status | Recomp | DLC wired in Arena |
+| Tour stop | Game | Status | Recomp | DLC support |
 |---|---|---|---|---|
-| 01 | **Rock Band** | ✅ Playable | [rock-band-recomp](https://github.com/kelvin-quida/rock-band-recomp) v0.8.0 by kelvin-quida | 508 DLC packages |
-| 02 | **Rock Band 2** | ✅ Playable | RB2Recomp v0.1.1 by ElGuslml | 322 DLC packages (321 Rock Band 2 packages + AC/DC Live "ACDC Pack 1") |
-| 03 | **The Beatles: Rock Band** | ✅ Playable | TBRBRecomp v0.1.2 by ElGuslml | Base game (no Beatles DLC wired) |
-| 04 | **Rock Band 3** | 🛠️ In progress | Built with hooks from [band3_recomp](https://github.com/ihatecompvir/band3_recomp) by ihatecompvir | Not wired yet |
-| 05 | **LEGO Rock Band** | 🔜 Coming soon | Planned | Not wired yet |
+| 01 | **Rock Band** | ✅ Playable | [rock-band-recomp](https://github.com/kelvin-quida/rock-band-recomp) v0.8.0 by kelvin-quida | DLC Manager (BYO) |
+| 02 | **Rock Band 2** | ✅ Playable | RB2Recomp v0.1.1 by ElGuslml | DLC Manager (BYO) |
+| 03 | **The Beatles: Rock Band** | ✅ Playable | TBRBRecomp v0.1.2 by ElGuslml | Base game |
+| 04 | **Rock Band 3** | 🛠️ In progress | Built with hooks from [band3_recomp](https://github.com/ihatecompvir/band3_recomp) by ihatecompvir | In progress |
+| 05 | **LEGO Rock Band** | 🔜 Coming soon | Planned | Planned |
 | 06 | **Green Day: Rock Band** | ✅ Playable | GreenDayRecomp v0.1.0, a custom Rock Band Arena recomp on ReXGlue SDK v0.16.0 | Base game |
-
-**About the counts.** The numbers above are **DLC packages**, which is what Arena counts. A package is not always one song: some packs hold several songs. Base-game setlist sizes and a total song count across the collection have not been tallied here, so this page does not claim one.
 
 Rock Band 1 needs the **USA** Xbox 360 disc (Media ID `7EC7245F`). The Beatles: Rock Band and Green Day: Rock Band were set up from All Regions discs.
 
@@ -49,7 +47,7 @@ Rock Band 1 needs the **USA** Xbox 360 disc (Media ID `7EC7245F`). The Beatles: 
 - **Display & Ultrawide (`S`).** Set resolution, fullscreen, and ultrawide per game. Rock Band 2 and The Beatles: Rock Band run at 5120×1440. Green Day: Rock Band has true 32:9 ultrawide (Hor+, not stretched), controlled from the same menu.
 - **High frame rates.** Rock Band 2 and The Beatles: Rock Band offer 60, 120, 144, 160, 165, and 240 FPS targets. Rock Band is set up for 120 FPS.
 - **Instruments & Mic (`I`).** Guitar, drums, and vocals. Xbox 360 and CRKD Gibson / Xbox One guitars use their native fret and strum inputs through GameInput. PS3 Rock Band guitar and drum kits work through their Harmonix USB dongles. A PC or USB microphone works for vocals.
-- **DLC Manager (`D`).** See the wired DLC folder and package count, and rescan packages. Original DLC files are read in place and left untouched.
+- **DLC Manager (`D`).** Point Arena at your own DLC folder to scan and manage your packages. Original DLC files are read in place and left untouched.
 - **Per-game settings.** Open the selected game's own launcher for controls, calibration, settings, and trophies where that game provides one. Green Day: Rock Band uses its in-game settings overlay on `F1`.
 - **Achievements.** Rock Band's launcher has a Trophies tab. The Beatles: Rock Band shows achievements on `F7`. Green Day: Rock Band shows achievements on `F5`.
 
@@ -87,10 +85,10 @@ In a game, `Alt+F4` returns to Rock Band Arena. In Rock Band 2 and The Beatles: 
 
 ## ⚠️ Known notes
 
-- Rock Band scans its DLC after you press Start. With 508 packages wired, that scan took about two minutes before the menus responded.
+- Rock Band scans its DLC folder after you press Start; large DLC sets can take a couple of minutes before the menus respond.
 - Rock Band 2 and The Beatles: Rock Band currently sign in one profile. Other connected controllers join as guests, so a drum player may need to be the first controller used, or join through Band Quickplay.
 - Intro videos can stay 16:9 with side bars on an ultrawide display.
-- Loading a very large mixed DLC set into Rock Band 2 was unstable in testing (856 to 911 packages crashed during the song scan). The current Rock Band 2 setup uses 322 packages.
+- Very large mixed DLC sets in Rock Band 2 (850+ packages) can cause instability during the song scan.
 
 ---
 
