@@ -9,7 +9,7 @@
 One Windows launcher for the Rock Band games, running natively on PC through static recompilation.
 Pick a game, set your display, instruments, and DLC, and play.
 
-[![Download](https://img.shields.io/badge/Download-coming%20soon-2ea44f?style=for-the-badge)](https://github.com/Bodheenyc/rock-band-arena/releases)
+[![Download](https://img.shields.io/badge/Download-v1.0.0-2ea44f?style=for-the-badge)](https://github.com/Bodheenyc/rock-band-arena/releases/latest)
 [![Discord](https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/q36EAdSPdH)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](#-getting-started)
 [![Bring your own game](https://img.shields.io/badge/Game%20files-bring%20your%20own-orange?style=for-the-badge)](#-getting-started)
@@ -28,14 +28,14 @@ Pick a game, set your display, instruments, and DLC, and play.
 
 ## 🎮 The games
 
-| Tour stop | Game | Status | Recomp | DLC support |
+| Tour stop | Game | Status | Recomp | Import support |
 |---|---|---|---|---|
-| 01 | **Rock Band** | ✅ Playable | [rock-band-recomp](https://github.com/kelvin-quida/rock-band-recomp) v0.8.0 by kelvin-quida | DLC Manager (bring your own DLC) |
-| 02 | **Rock Band 2** | ✅ Playable | RB2Recomp v0.1.1 by ElGuslml | DLC Manager (bring your own DLC) |
-| 03 | **The Beatles: Rock Band** | ✅ Playable | TBRBRecomp v0.1.2 by ElGuslml | Base game (bring your own disc) |
-| 04 | **Rock Band 3** | ✅ Playable | RB3Recomp v0.1.0, a custom Rock Band Arena recomp on ReXGlue SDK v0.16.0 | Base game (bring your own disc) |
-| 05 | **LEGO Rock Band** | ✅ Playable | LegoRockBandRecomp v0.1.0, a custom Rock Band Arena recomp on ReXGlue SDK v0.16.0 | Base game (bring your own disc) |
-| 06 | **Green Day: Rock Band** | ✅ Playable | GreenDayRecomp v0.1.0, a custom Rock Band Arena recomp on ReXGlue SDK v0.16.0 | Base game (bring your own disc) |
+| 01 | **Rock Band** | ✅ Playable | [rock-band-recomp](https://github.com/kelvin-quida/rock-band-recomp) v0.8.0 by kelvin-quida | In-launcher Game & DLC Import (BYO) |
+| 02 | **Rock Band 2** | ✅ Playable | RB2Recomp v0.1.1 by ElGuslml | In-launcher Game & DLC Import (BYO) |
+| 03 | **The Beatles: Rock Band** | ✅ Playable | TBRBRecomp v0.1.2 by ElGuslml | In-launcher Game & DLC Import (BYO) |
+| 04 | **Rock Band 3** | ✅ Playable | RB3Recomp v0.1.0, a custom Rock Band Arena recomp on ReXGlue SDK v0.16.0 | In-launcher Game & DLC Import (BYO) |
+| 05 | **LEGO Rock Band** | ✅ Playable | LegoRockBandRecomp v0.1.0, a custom Rock Band Arena recomp on ReXGlue SDK v0.16.0 | In-launcher Game & DLC Import (BYO) |
+| 06 | **Green Day: Rock Band** | ✅ Playable | GreenDayRecomp v0.1.0, a custom Rock Band Arena recomp on ReXGlue SDK v0.16.0 | In-launcher Game & DLC Import (BYO) |
 
 Each user supplies their own copy of every game and any DLC they want to use.
 
@@ -46,10 +46,11 @@ Rock Band 1 needs the **USA** Xbox 360 disc (Media ID `7EC7245F`). The Beatles: 
 ## ✨ Features
 
 - **One launcher for the collection.** Browse all six playable tour stops and launch the selected game with **Enter**.
+- **Import / Setup Game (`M`).** Import each of the six games directly in the launcher. Games that haven't been set up show **Not Imported** and an **Import Game** button. Select it, or press **Enter** or **M**, to open **Import / Setup Game**. Use the native Windows file and folder pickers to choose your game's recompiled `.exe` or game folder and your extracted Xbox 360 disc folder, then click **Save / Apply**. **Reset Path** clears the setup for that game. Press **M** anytime to change an imported game's paths.
 - **Display & Ultrawide (`S`).** Set resolution, fullscreen, and ultrawide per game. Rock Band 2 and The Beatles: Rock Band use Vulkan and run at 32:9 ultrawide (5120×1440). Rock Band 3, LEGO Rock Band, and Green Day: Rock Band use Direct3D 12 at 2x internal resolution, with true 32:9 ultrawide (Hor+, not stretched).
 - **Frame rates.** Rock Band 2 and The Beatles: Rock Band offer 60, 120, 144, 160, 165, and 240 FPS targets. Rock Band uses Vulkan and is set up for 120 FPS. Rock Band 3, LEGO Rock Band, and Green Day: Rock Band run at 60 FPS.
 - **Instruments & Mic (`I`).** Guitar, drums, and vocals. Xbox 360 and CRKD Gibson / Xbox One guitars use their native fret and strum inputs through GameInput. PS3 Rock Band guitar and drum kits work through their Harmonix USB dongles. A PC or USB microphone works for vocals. Rock Band 3, LEGO Rock Band, and Green Day: Rock Band support SDL3 and XInput instruments.
-- **DLC Manager (`D`).** Point Arena at your own DLC folder to scan and manage your packages. Original DLC files are read in place and left untouched.
+- **DLC Manager (`D`).** Manage your own DLC for the currently selected game. **Browse DLC Folder…** points that game at an existing Xbox 360 DLC folder (for example `00000002`) and reads the packages in place for Rock Band, Rock Band 2, and The Beatles: Rock Band. For Rock Band 3, LEGO Rock Band, and Green Day: Rock Band, it copies those packages into the game's content folder, leaving your originals untouched. **Import DLC Files…** copies selected DLC packages into that game's DLC folder without moving or deleting your original files.
 - **Per-game settings.** Open the selected game's own launcher for controls, calibration, settings, and trophies where that game provides one. Rock Band 3, LEGO Rock Band, and Green Day: Rock Band have an in-game Settings overlay on `F1`.
 - **Achievements.** Rock Band's launcher has a Trophies tab. The Beatles: Rock Band shows its 50 achievements on `F7`. Green Day: Rock Band shows achievements on `F5`.
 - **Update checker.** Rock Band Arena silently checks GitHub Releases on startup and shows a badge in the header when a newer release is available. You can also select **Check for Updates** in **Hotkeys & Info**.
@@ -59,10 +60,11 @@ Rock Band 1 needs the **USA** Xbox 360 disc (Media ID `7EC7245F`). The Beatles: 
 
 | Key | Action |
 |---|---|
-| `Enter` | Play the selected game |
+| `Enter` | Play the selected game, or open **Import / Setup Game** if it hasn't been imported |
+| `M` | **Import / Setup Game**: choose the selected game's `.exe` or game folder and extracted Xbox 360 disc folder (all 6 games) |
 | `S` | Display & Ultrawide |
 | `I` | Instruments & Mic |
-| `D` | DLC Manager |
+| `D` | **DLC Manager** for the selected game: **Browse DLC Folder…** (read in place) or **Import DLC Files…** (copy packages, originals untouched) |
 | `G` | Open GitHub |
 | `C` | Open Discord |
 | `Esc` | Back / Close |
@@ -82,19 +84,19 @@ In a game, `Alt+F4` returns to Rock Band Arena. In Rock Band 2 and The Beatles: 
 
 ## 🚀 Getting started
 
-1. Download the launcher from [GitHub Releases](https://github.com/Bodheenyc/rock-band-arena/releases). **The first public release is coming soon.**
+1. Download `RockBandArena-public-release.zip` from [GitHub Releases](https://github.com/Bodheenyc/rock-band-arena/releases/latest).
 2. Unzip it anywhere and run `RockBandArena.exe`.
-3. Point each game at your own extracted Xbox 360 disc. In the current development build, these paths are set in `games.json`.
-4. Optional: add your own DLC through the **DLC Manager** (`D`).
-5. Plug in your guitar, drums, controller, or USB mic, then check them under **Instruments & Mic** (`I`).
-6. Select a game and press **Enter**.
+3. Select a game and press **Enter** (or `M`) to open **Import / Setup Game**, pick your game `.exe`/folder and extracted Xbox 360 disc folder, and click **Save / Apply** (no manual `games.json` editing needed).
+4. Optional: press `D` (**DLC Manager**) to browse an existing Xbox 360 DLC folder or import DLC packages.
+5. Plug in your guitar, drums, controller, or USB mic, check them under **Instruments & Mic** (`I`), and press **Enter** to play.
 
 ### Requirements
 
 - Windows 10 or 11, 64-bit
 - Your own Xbox 360 disc for each game you want to play
+- The Windows recompilation executable (`.exe`) for each game you want to play; the launcher download does not include these
 - A guitar, drum kit, microphone, or controller
-- Additional runtime requirements for the public release will be listed with the release.
+- Microsoft Edge WebView2 Runtime
 
 ---
 
